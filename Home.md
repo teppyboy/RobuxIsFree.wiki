@@ -1,3 +1,3 @@
 Welcome to the RobuxIsFree wiki!
 
-in here i won't teach u okey :)
+Okey i will up8 this later
