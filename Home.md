@@ -1,3 +1,4 @@
 Welcome to the RobuxIsFree wiki!
 
-Okey i will up8 this later
+So you already know how to use github and visual studio.
+Goodbye
